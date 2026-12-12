@@ -1,0 +1,8 @@
+train.csv
+val.csv
+test.csv
+answer*.csv
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
